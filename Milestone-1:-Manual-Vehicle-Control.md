@@ -16,3 +16,5 @@
 4. There should be no significant learning curve to operate the manual control of the vehicle. 
 
 5. The user should have the ability to stop the vehicle manually even if the vehicle is not being manually controlled right then.
+
+[Link to Milestone](https://github.com/DIT113-V22/group-09/milestone/2)
