@@ -7,4 +7,4 @@
 2. The GUI should be responsive, without any major input delays. 
 3. The GUI should be visually appealing and cohesive.
 	
-[Link to Milestone] (https://github.com/DIT113-V22/group-09/milestone/6)
+[Link to Milestone](https://github.com/DIT113-V22/group-09/milestone/6)
