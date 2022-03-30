@@ -1,4 +1,4 @@
-**##User Stories**
+## **User Stories**
 1. As a user I want to be able to say what direction I want the vehicle to go so that it can go to my desired destination
 2. As a user I want to give multiple, ordered instructions so that the vehicle avoids obstacles and follows a specified path
 
