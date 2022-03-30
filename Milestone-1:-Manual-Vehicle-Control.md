@@ -1,5 +1,3 @@
-# Manual Vehicle Control
-
 ## Functional Requirements:
 
 1. The system shall take user input via control panel presented to the user.
