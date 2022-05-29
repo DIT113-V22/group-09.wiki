@@ -1,4 +1,4 @@
-## **Description**
+## **Summary**
 
 
 ## **Functional Requirements**
