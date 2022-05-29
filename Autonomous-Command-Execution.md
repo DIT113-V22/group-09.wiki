@@ -1,3 +1,6 @@
+## **Summary**
+The car should be able to execute commands such as moving for a certain distance or turning for a certain degree. The commands should be executed in order with a high accuracy.
+
 ## **Functional Requirements**
 1. The system shall be able to take a list of commands and execute them in order.
 2. The system shall list all commands to be executed to the user so the user can see what is being executed.
