@@ -1,4 +1,4 @@
-## **Summary:**
+## **Summary**
 The focus of this milestone is be provide a way of translating natural language into executable commands. The aim is to have a stable foundation for basic sentences containging only a single command, as well as sentences containing multiple ones. It will be built in a way that it can accept both console input or a text file and output a specific format to be consistent format.
 
 ## **Functional Requirements**
