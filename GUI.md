@@ -1,3 +1,6 @@
+## Summary
+
+
 ## Functional Requirements
 1. The GUI shall have a method of accessing all major functionalities of the software.
 2. The GUI shall be cohesively structured and include an escape hatch to allow the user to return to the homescreen.
