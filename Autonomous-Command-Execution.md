@@ -1,5 +1,5 @@
 ## **Summary**
-The car should be able to execute commands such as moving for a certain distance or turning for a certain degree. The commands should be executed in order with a high accuracy.
+We want the operator to be able to control the car through autonomous commands which will be executed by the car with precision. 
 
 ## **Functional Requirements**
 1. The system shall be able to take a list of commands and execute them in order.
