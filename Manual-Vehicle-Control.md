@@ -1,3 +1,6 @@
+## **Summary**
+The goal of this milestone is making a system that makes it possible for the operator to manually navigate the car.
+
 ## **Functional Requirements**
 1. The system shall take user input via control panel presented to the user.
 2. The system shall send the corresponding instructions to move in the way the user input dictates. 
