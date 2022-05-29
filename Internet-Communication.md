@@ -1,5 +1,5 @@
 ## **Summary**
-The car and the client should be able to reliably communicate with each other through the internet.
+The purpose of this milestone is to establish a reliable communication channel between the car and the client via the internet which can be used for different uses such as controlling the car and receiving the video feed/sensors data.
 
 ## **Functional Requirements**
 1. The system shall use MQTT protocol for the connection between the user and the car.
